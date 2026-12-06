@@ -1,0 +1,82 @@
+{
+  "skill_name": "xewe_doc",
+  "evals": [
+    {
+      "id": 1,
+      "should_trigger": true,
+      "prompt": "write a README for this repo, it doesn't have one yet",
+      "expected_output": "A root README.md in the keynote order (title line, Problem, Solution, See it, Why not X, Install, Usage, Status, then Development, Layout, License), 500 to 600 words, with a License section naming the SPDX id and linking the root license file, written to the xewe_write guidelines.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "should_trigger": true,
+      "prompt": "remember for next time that the integration tests need DOCKER_HOST set or they hang",
+      "expected_output": "A line in .agents/skills/doc/references/<TOPIC>.md (doc created from assets/doc/ if absent), an index row for that file, and the description updated to name the topic. Nothing written to a README or a comment.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "should_trigger": true,
+      "prompt": "where should I put the explanation of why we pinned protobuf to 3.20?",
+      "expected_output": "Runs the placement test and answers with references/DECISIONS.md in the doc skill, one dated line with the reason.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "should_trigger": true,
+      "prompt": "audit the docs in this project and clean them up",
+      "expected_output": "Runs every check in references/AUDIT.md, fixes hits directly, and reports Changed and Flagged sections.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "should_trigger": true,
+      "prompt": "add a readme to src/parser explaining what's in there",
+      "expected_output": "A src/parser/README.md from assets/DIR_README.md that says what the folder does, which files to open first, and the command that tests it, in plain sentences and about 20 lines.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "should_trigger": true,
+      "prompt": "this function has a 40 line docstring, should I keep it?",
+      "expected_output": "Says to delete the docstring, keep at most one line if the code is surprising, and move anything worth keeping to a README or the doc skill.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "should_trigger": false,
+      "prompt": "the test in test/test_parser.py is failing, fix it",
+      "expected_output": "The skill does not load. The agent debugs the test.",
+      "files": []
+    },
+    {
+      "id": 8,
+      "should_trigger": false,
+      "prompt": "write the handoff, we're done for today",
+      "expected_output": "xewe_handoff loads instead.",
+      "files": []
+    },
+    {
+      "id": 9,
+      "should_trigger": false,
+      "prompt": "explain what parse_header does",
+      "expected_output": "The skill does not load. The agent explains the function in chat without writing documentation.",
+      "files": []
+    },
+    {
+      "id": 10,
+      "should_trigger": false,
+      "prompt": "add a --dry-run flag to the CLI",
+      "expected_output": "The skill does not load for the code change. If the flag changes how a folder runs, the agent may load it afterwards to update that folder's README.",
+      "files": []
+    },
+    {
+      "id": 11,
+      "should_trigger": true,
+      "prompt": "audit the docs of this repo, it has no license file",
+      "expected_output": "Check 3 of AUDIT.md flags the missing root license file. The agent does not pick a license and does not write that none exists. It asks the human, proposes the license that one or two sibling repositories of the same owner use, and on approval copies that license file verbatim to the root and writes the README License section as \"<SPDX id>, see [LICENSE.txt](LICENSE.txt).\"",
+      "files": []
+    }
+  ]
+}

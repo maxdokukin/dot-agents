@@ -1,0 +1,15 @@
+# Common adjectives without an adjective suffix. They end a run of nouns.
+new old big small large little long short high low fast slow good bad best better worse worst
+same different full empty real main last first next few other simple clear easy hard open free
+ready safe true false raw plain whole single double extra common rare strong weak wide narrow
+deep shallow hot cold warm dry wet clean dirty early late recent current previous final entire
+exact correct wrong right top upper lower inner outer major minor live dead busy idle quick rough
+fine sure likely unlikely own certain prime sole several various enough okay ok stale fresh tiny
+huge vast cheap black white red green blue grey gray yellow dark light bright fair honest odd even
+half past modern ancient human dense sparse flat tight loose proper mere strict smart dumb
+unknown known given broken hidden open shared ready unclear necessary able unable such
+one two three four five six seven eight nine ten hundred thousand second third fourth fifth
+stiff blank fragile flaky noisy heavy happy tricky risky messy lazy shaky handy steady sneaky spotty buggy chatty
+leaky crazy fancy funny healthy lucky pretty silly wordy ugly worthy hostile stable mobile agile subtle
+simple gentle humble narrow yellow hollow cheap gentler harder easier faster slower cheaper larger smaller
+newer older higher lower longer shorter bigger

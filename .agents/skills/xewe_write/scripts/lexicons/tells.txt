@@ -1,0 +1,117 @@
+# Phrases that readers recognise as machine prose, one per line:
+#   phrase | group | hint
+# Groups: style = the older list in section 13 of MARKERS.md; the rest come from MARKERS.md.
+# Author-compiled and unvalidated. The list is a backstop for the deletion check in MARKERS.md.
+robust | style | name the property, such as "retries three times"
+seamless | style | say what works without extra steps
+seamlessly | style | cut it, or say what needs no extra step
+leverage | style | use
+leverages | style | uses
+leveraging | style | using
+delve | style | look at, or cut it
+delves | style | looks at, or cut it
+delving | style | looking at, or cut it
+crucial | style | say what breaks without it
+crucially | style | cut it
+genuinely | style | cut it
+nuanced | style | say what the difference is
+landscape | style | name the actual set of things
+pivotal | style | say what depends on it
+underscores the | style | shows the
+underscore the | style | show the
+showcase | style | show
+showcases | style | shows
+tapestry | style | cut it
+testament | style | say what it proves
+multifaceted | style | name the parts
+holistic | style | say what it covers
+foster | style | say what changes
+fosters | style | say what changes
+serves as | style | is
+stands as | style | is
+functions as | style | is
+it's worth noting | style | delete the opener
+it is worth noting | style | delete the opener
+it's important to note | style | delete the opener
+it is important to note | style | delete the opener
+importantly | style | delete the opener
+in summary | style | end at the last fact
+in conclusion | style | end at the last fact
+to sum up | style | end at the last fact
+let me know if | style | stop at the last fact
+i hope this helps | style | stop at the last fact
+experts agree | style | name the source
+think of it as | style | say what it does
+load-bearing | metaphor | important, or say what depends on it
+load bearing | metaphor | important, or say what depends on it
+earns its keep | metaphor | is useful, or still matters
+earns its place | metaphor | is useful
+earn their keep | metaphor | are useful
+earns its counter space | metaphor | is useful
+a dial worth turning | metaphor | a parameter worth changing
+carry the argument | metaphor | support the argument
+carries the argument | metaphor | supports the argument
+doing the heavy lifting | metaphor | does most of the work, or name the part
+does the heavy lifting | metaphor | does most of the work, or name the part
+doing a lot of work | metaphor | say what it contributes
+does a lot of work | metaphor | say what it contributes
+eats into | metaphor | reduces
+papers over | metaphor | hides, or works around
+falls out of | metaphor | follows from
+comes for free | metaphor | needs no extra work
+buys you | metaphor | gives you
+pays for itself | metaphor | say what it saves
+under the hood | metaphor | inside, or internally
+smoking gun | metaphor | the evidence
+silver bullet | metaphor | a complete fix
+low-hanging fruit | metaphor | the easy fixes
+double-edged sword | metaphor | has a cost and a benefit
+game changer | metaphor | say what changes
+game-changer | metaphor | say what changes
+north star | metaphor | the main goal
+deep dive | metaphor | a detailed look
+moving parts | metaphor | name the parts
+the honest answer | verdict | give the answer
+the honest version | verdict | give the answer
+the short answer | verdict | give the answer
+the real answer | verdict | give the answer
+the uncomfortable truth | verdict | state the fact
+honestly, | verdict | cut it
+honestly the | verdict | cut it
+frankly, | verdict | cut it
+candidly, | verdict | cut it
+to be clear | verdict | cut it
+make no mistake | verdict | cut it
+plain and simple | verdict | cut it
+worth stating plainly | verdict | state it
+stated fairly | verdict | cut it
+this matters | salience | say what depends on it
+that matters | salience | say what depends on it
+which matters | salience | say what depends on it
+worth flagging | salience | state the fact
+worth calling out | salience | state the fact
+worth emphasizing | salience | state the fact
+the key insight | salience | state the fact
+the key point | salience | state the fact
+the real question | salience | ask the question
+here's the thing | signpost | state the point
+here's the part | signpost | state the point
+here's where it gets | signpost | state the point
+here's the kicker | signpost | state the point
+the kicker | signpost | state the point
+the upshot | signpost | state the result
+bottom line | signpost | state the result
+long story short | signpost | state the result
+tl;dr | signpost | state the result
+the trap is | gotcha | say what goes wrong
+and the trap | gotcha | say what goes wrong
+the catch is | gotcha | say what goes wrong
+the gotcha | gotcha | say what goes wrong
+footgun | gotcha | say what goes wrong and when
+foot-gun | gotcha | say what goes wrong and when
+sharp edge | gotcha | say what goes wrong and when
+sharp edges | gotcha | say what goes wrong and when
+quietly | gotcha | say what actually happens
+great question | opener | answer the question
+you're absolutely right | opener | say what was right and continue
+excellent question | opener | answer the question

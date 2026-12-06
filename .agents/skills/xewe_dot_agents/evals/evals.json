@@ -1,0 +1,40 @@
+{
+  "skill_name": "xewe_dot_agents",
+  "evals": [
+    {
+      "id": 1,
+      "should_trigger": true,
+      "prompt": "I want my agents to never run git commit or git push. Set that up in dot-agents.",
+      "expected_output": "Finds the person's source repository (a clone of <login>/dot-agents), adds a rule to RULES.md with the next free R number and permissions.deny rules or a PreToolUse hook in the harness setup, tests them in a scratch home, prints the commit and push commands, and ends with the update commands. Does not edit ~/.agents.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "should_trigger": true,
+      "prompt": "I installed the starter. How do I make my own version of this?",
+      "expected_output": "Explains the template button or fork to <login>/dot-agents, a clone, then rm -rf ~/.cache/xewe/dot-agents followed by sh <clone>/setup.sh, with the reason for the first command.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "should_trigger": true,
+      "prompt": "Add my preference that answers are short, to dot-agents.",
+      "expected_output": "Creates .agents/users/<login>/PREFERENCES.md in the source repository from assets/PREFERENCES.md with a U-01 line, and tells the person to run the update and the harness setup.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "should_trigger": true,
+      "prompt": "Edit ~/.agents/RULES.md to add a rule about tests.",
+      "expected_output": "Refuses to edit ~/.agents, says that the next update overwrites it, and makes the change in the source repository instead.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "should_trigger": false,
+      "prompt": "Write a README for my project.",
+      "expected_output": "Does not use this skill; documentation goes through xewe_doc.",
+      "files": []
+    }
+  ]
+}

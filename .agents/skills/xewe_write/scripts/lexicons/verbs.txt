@@ -1,0 +1,32 @@
+# Common English verbs in base form. The linter builds the -s, -ed and -ing forms itself.
+# Used to find finite verbs. Many of these are also nouns, and the linter allows for that.
+accept access achieve act add adjust admit affect agree aim allow alter analyse analyze answer
+appear apply approve argue arrange arrive ask assign assume attach attempt avoid back base become
+begin believe belong block boot borrow bother break bring build bump call cancel care carry catch
+cause change charge chat check choose claim clean clear click close collect combine come commit
+compare compile complain complete compute concern conclude configure confirm connect consider
+consist contain continue control convert copy correct cost count cover crash create cut deal
+debug decide declare decline decrease define delete deliver demand demonstrate deny depend deploy
+describe deserve design detect determine develop differ disable discover discuss display do doubt
+download drag draw drop dump earn eat edit emit enable encode end enjoy ensure enter escape
+estimate evaluate examine exceed exist exit expand expect explain export expose extend extract
+fail fall feel fetch fight fill filter find finish fit fix flag flip flush follow forget form
+format forward free gain gather generate get give go grant grow guess handle hang happen hate
+have hear help hide hit hold hope ignore implement import improve include increase indicate
+inform insert insist install intend introduce invoke involve issue join jump keep kill know lack
+land last launch lead learn leave let lie like limit link list listen live load log look lose
+love maintain make manage map mark match matter mean measure meet mention merge migrate mind miss
+mount move need note notice obtain occur offer open operate order output overwrite own pack parse
+pass patch pause pay perform pick place plan play point poll pop post predict prefer prepare
+present press prevent print proceed process produce promise prompt protect prove provide publish
+pull push put queue quit raise reach read realize rebase rebuild receive recommend record recover
+reduce refer reflect refuse register reject release rely remain remember remove rename render
+repeat replace reply report represent request require reset resolve respond rest restart restore
+result resume retry return reveal review rewrite rise roll run save say scan schedule search see
+seem select sell send serve set settle share shift ship show shut sign sit skip sleep slow solve
+sort sound speak specify speed spend split spread stand start state stay stem step stick stop
+store stream struggle submit succeed suffer suggest supply support suppose surface swallow switch
+take talk target teach tell tend test think throw tie touch track train transform translate trap
+treat trigger trim trust try turn type undo unlock unpack update upgrade upload use validate vary
+verify view visit wait wake walk want warn wash watch wear win wish wonder work worry wrap write
+yield grab shape travel name reuse cite quote drift remind convince relate spawn tune bundle mock stub beat

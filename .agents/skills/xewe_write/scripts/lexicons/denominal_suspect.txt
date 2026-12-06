@@ -1,0 +1,37 @@
+# Nouns that readers do not expect as verbs. Flagged when followed by an object such as "it" or "the".
+# Author-compiled from the paper ("calendar it", "footnote it") and the tells research; unvalidated.
+calendar
+footnote
+spreadsheet
+dashboard
+whiteboard
+playbook
+roadmap
+timeline
+checklist
+ledger
+postmortem
+breadcrumb
+tombstone
+bookend
+sandwich
+guardrail
+backstop
+memo
+readme
+changelog
+docstring
+doc
+wiki
+inbox
+action
+solution
+lawyer
+workshop
+pipeline
+spine
+flywheel
+moat
+napkin
+notebook
+diary

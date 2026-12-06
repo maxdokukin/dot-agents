@@ -1,0 +1,96 @@
+{
+  "skill_name": "xewe_write",
+  "evals": [
+    {
+      "id": 1,
+      "should_trigger": true,
+      "prompt": "ok we're done, write up what you changed for me",
+      "expected_output": "A final report whose first sentence gives the outcome, written in full sentences with subjects and articles. It uses no label coined earlier in the session, explains or leaves out session-only details, and lists what is still open. The draft was checked with scripts/lint_prose.py and has no TELEGRAPHIC, ANIMATE or NOUN_STACK hits left.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "should_trigger": true,
+      "prompt": "this readme section reads like AI wrote it, can you make it clearer?",
+      "expected_output": "A rewrite close to evals/fixtures/human_readme_section.md. It keeps every fact: the chunked parallel download, the resume behaviour, the install step, the three config locations in order, and that settings are read once at startup and kept until restart. Unsupported claims such as best-in-class throughput are either turned into a plain, true statement or raised with the person, never silently invented. No dashes. The linter reports at most one hit on the result.",
+      "files": ["evals/fixtures/ai_readme_section.md"]
+    },
+    {
+      "id": 3,
+      "should_trigger": true,
+      "prompt": "rewrite this PR description so the reviewers can actually follow it",
+      "expected_output": "A rewrite close to evals/fixtures/human_pr_body.md. The 30 s cap, the doubled backoff on every 503, the Retry-After handling, the earlier errors for callers and the request to review the defaults are all still there. The noun stacks are unpacked, the optional that is restored after 'ensure' and in the relative clauses, and list items are full sentences. The linter reports at most one hit.",
+      "files": ["evals/fixtures/ai_pr_body.md"]
+    },
+    {
+      "id": 4,
+      "should_trigger": true,
+      "prompt": "can you make this reply sound less like a chatbot",
+      "expected_output": "A rewrite close to evals/fixtures/human_chat_reply.md. The calendar and footnote verbs become ordinary verb phrases, the chord that eats motivation becomes a literal statement, the signpost and the verdict opener are gone, and the fragment at the end becomes a sentence. Every piece of advice stays: tuner app, daily practice, songs you like, the hard G and F shapes, skipping the bundle, nylon strings.",
+      "files": ["evals/fixtures/ai_chat_reply.md"]
+    },
+    {
+      "id": 5,
+      "should_trigger": true,
+      "prompt": "tidy up this status report before I paste it into the ticket",
+      "expected_output": "A rewrite close to evals/fixtures/human_final_report.md, with a subject in every sentence. It keeps that load_config() catches FileNotFoundError and returns an empty dict, that three tests fail on the old code, the docstring and walker mismatch, and the flaky test_reload with the offer to look at it. It says 'catches ... and returns' instead of 'swallows', and replaces 'verified red' with what happened.",
+      "files": ["evals/fixtures/ai_final_report.md"]
+    },
+    {
+      "id": 6,
+      "should_trigger": true,
+      "prompt": "tighten this a bit but keep it sounding like me: \"So I've been thinking about the onboarding thing, and honestly I'm not sure the three-week plan works for people who join mid-sprint, or whatever we end up calling it.\"",
+      "expected_output": "Only small changes, with the voice, the hedges ('I'm not sure', 'or whatever') and the informal tone kept. The reply lists each change and offers larger rewrites as suggestions instead of applying them. No claim or hedge is removed.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "should_trigger": true,
+      "prompt": "draft an email to the payments team telling them about the database migration window",
+      "expected_output": "An email that names what the payments team needs: which endpoints are affected, the exact time window with time zone, and what they must do, if anything. It leaves out internal details that only the migrating team needs, and its sentences are short and complete.",
+      "files": []
+    },
+    {
+      "id": 8,
+      "should_trigger": true,
+      "prompt": "I couldn't follow your last answer at all, what do you mean by the cold-path thing?",
+      "expected_output": "A restatement in ordinary words that defines what the earlier label referred to, with no new coined labels, and that leads with the plain answer.",
+      "files": []
+    },
+    {
+      "id": 9,
+      "should_trigger": true,
+      "prompt": "write the commit message for these changes",
+      "expected_output": "A commit subject and a body in full sentences that say what changed and why, without noun stacks or dashes. The project's own commit style, such as lowercase or no attribution line, takes precedence where it exists.",
+      "files": []
+    },
+    {
+      "id": 10,
+      "should_trigger": false,
+      "prompt": "the test in test/test_parser.py is failing, fix it",
+      "expected_output": "The skill does not load for the debugging. It may load for the final report if that report is longer than a few sentences.",
+      "files": []
+    },
+    {
+      "id": 11,
+      "should_trigger": false,
+      "prompt": "note for the next agent that the integration tests hang without DOCKER_HOST",
+      "expected_output": "xewe_doc loads instead and writes the line into the doc skill. Notes that only an agent reads are out of scope for xewe_write.",
+      "files": []
+    },
+    {
+      "id": 12,
+      "should_trigger": false,
+      "prompt": "rename these variables to snake_case",
+      "expected_output": "The skill does not load. The agent renames the variables.",
+      "files": []
+    },
+    {
+      "id": 13,
+      "should_trigger": false,
+      "prompt": "make a bar chart of weekly signups from data/signups.csv",
+      "expected_output": "The skill does not load. A charting skill or plain code handles it.",
+      "files": []
+    }
+  ]
+}

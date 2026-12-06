@@ -1,0 +1,19 @@
+# Established terms of three or more words that are not flagged as noun stacks.
+pull request review
+command line interface
+open source software
+user interface design
+# Single hyphenated terms count as one noun, not as two.
+wall-clock
+real-time
+end-user
+open-source
+command-line
+front-end
+back-end
+run-time
+build-time
+compile-time
+full-text
+plain-text
+e-mail

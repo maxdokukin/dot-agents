@@ -1,0 +1,10 @@
+{
+  "ai_chat_reply.md": {"min": {"DASH": 2, "TELL": 2, "ANIMATE": 2, "DENOMINAL": 2, "NOUN_STACK": 1, "DROPPED_THAT": 1, "TELEGRAPHIC": 1}},
+  "ai_final_report.md": {"min": {"DASH": 1, "TELL": 3, "ANIMATE": 2, "DENOMINAL": 1, "NOUN_STACK": 3, "DROPPED_THAT": 1, "TELEGRAPHIC": 3}},
+  "ai_pr_body.md": {"min": {"DASH": 2, "TELL": 2, "NOUN_STACK": 2, "DROPPED_THAT": 2, "LONG_SENTENCE": 1, "TELEGRAPHIC": 2}},
+  "ai_readme_section.md": {"min": {"DASH": 2, "TELL": 3, "ANIMATE": 1, "NOUN_STACK": 1, "DROPPED_THAT": 1, "FAR_VERB": 1}},
+  "human_chat_reply.md": {"max_total": 1},
+  "human_final_report.md": {"max_total": 1},
+  "human_pr_body.md": {"max_total": 1},
+  "human_readme_section.md": {"max_total": 1}
+}

@@ -1,0 +1,47 @@
+# Conventional technical personification that stays.
+# One word: a verb that is never flagged. Two words: a subject and a verb (base form) that are allowed together.
+wait
+throw
+accept
+return
+expect
+require
+listen
+run
+fail
+die
+kill
+sleep
+hide
+refuse
+trust
+know
+see
+read
+write
+ask
+tell
+assume
+decide
+own
+steal
+suffer
+feel
+panic
+learn
+remember
+notice
+tolerate
+reward
+starve
+lie
+compiler complain
+linter complain
+checker complain
+test complain
+book teach
+course teach
+guide teach
+tutorial teach
+lesson teach
+class teach
